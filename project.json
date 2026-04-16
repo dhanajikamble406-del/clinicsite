@@ -1,0 +1,23 @@
+{
+  "overview": "A complete, modern, fully responsive clinic website with a hero banner, services showcase, doctor profile, why-choose-us section, and contact info — designed in white and blue for a professional healthcare look.",
+  "features": [
+    "Hero banner with WhatsApp & Call Now buttons",
+    "Doctor about section with credentials",
+    "Services grid (General Consultation, Checkups, Specialized Treatments, Emergency Care)",
+    "Why Choose Us feature highlights",
+    "Contact section with address, phone, WhatsApp",
+    "Mobile-friendly responsive layout",
+    "Fixed navigation with mobile hamburger menu",
+    "Footer with clinic info"
+  ],
+  "category": "healthcare",
+  "tags": [
+    "clinic",
+    "doctor",
+    "dental",
+    "healthcare",
+    "responsive",
+    "landing-page"
+  ],
+  "last_updated": "2026-04-16T16:58:55.227Z"
+}
